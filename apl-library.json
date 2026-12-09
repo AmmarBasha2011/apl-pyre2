@@ -1,20 +1,20 @@
 {
-  "name": "pyre2",
-  "package": "pyre2",
-  "version": "1.0.0",
-  "title": "مكتبة pyre2 — مكتبة re2 للغة APL للغة APL",
-  "description": "مكتبة re2 للغة APL. كلمات عربية للغة APL تلف حزمة re2.",
-  "entry": "pyre2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyre2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyre2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyre2"
+ "name": "pyre2",
+ "package": "pyre2",
+ "version": "1.0.0",
+ "title": "مكتبة pyre2 للغة APL",
+ "description": "مكتبة re2 للغة APL. كلمات عربية للغة APL تلف حزمة re2.",
+ "entry": "pyre2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyre2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyre2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyre2"
 }
